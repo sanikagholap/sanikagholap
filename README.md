@@ -13,6 +13,7 @@
 - 🌱 Committed to continuous learning and improvement
 
 💡 I enjoy learning by building projects and exploring new technologies.
+💡 I enjoy the open source contributions.
 
 ---
 
